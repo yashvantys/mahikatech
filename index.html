@@ -231,11 +231,7 @@
           <div class="contact-detail"><strong>Location</strong><span>Gandhinagar, Gujarat, India</span></div>
         </div>
         <div>
-          <form action="https://formsubmit.co/yashvanty@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="New Mahika Tech website enquiry">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_next" value="https://www.mahikatech.com/#contact">
+          <form id="enquiryForm">
             <label>Name *<input name="name" required autocomplete="name"></label>
             <label>Email *<input name="email" type="email" required autocomplete="email"></label>
             <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
@@ -244,7 +240,8 @@
               <select name="service" required><option value="">Select a service</option><option>ERP software</option><option>Backend / API development</option><option>Application modernisation</option><option>AWS and DevOps</option><option>AI / RAG prototype</option><option>Maintenance and support</option><option>Other</option></select>
             </label>
             <label class="full">Project details *<textarea name="message" required placeholder="Briefly describe your requirement, current system and expected outcome."></textarea></label>
-            <div class="full"><button class="btn" type="submit">Send enquiry →</button></div>
+            <div class="full"><button class="btn" type="submit">Send enquiry →</button>
+            <p id="formStatus" style="margin-top:12px;font-weight:600"></p></div>
           </form>
         </div>
       </div>
@@ -257,5 +254,25 @@
       <div class="copyright">© 2026 Mahika Tech. All rights reserved.</div>
     </div>
   </footer>
+<script>
+document.getElementById('enquiryForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const form = e.target;
+  const btn = form.querySelector('button[type="submit"], button');
+  const status = document.getElementById('formStatus');
+  btn.disabled = true; btn.textContent = 'Sending...'; status.textContent = '';
+  const data = new FormData(form);
+  data.append('access_key', '8d98a08b-8c6b-4f51-b381-353e53bd0f49');
+  data.append('subject', 'New Mahika Tech website enquiry');
+  data.append('from_name', 'Mahika Tech Website');
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {method:'POST', body:data});
+    const out = await res.json();
+    if (out.success) { status.textContent = 'Thank you. Your message is sent.'; status.style.color='#13795b'; form.reset(); }
+    else { status.textContent = 'Sorry, message not sent. Please email us.'; status.style.color='#b42318'; }
+  } catch(err) { status.textContent = 'Sorry, message not sent. Please email us.'; status.style.color='#b42318'; }
+  btn.disabled = false; btn.textContent = 'Send enquiry →';
+});
+</script>
 </body>
 </html>
