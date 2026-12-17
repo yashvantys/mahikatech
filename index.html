@@ -1,151 +1,260 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mahika Tech | ERP, Node.js APIs and AWS</title>
-<meta name="description" content="Mahika Tech builds ERP software, fast Node.js and GraphQL APIs, and secure AWS platforms for growing business.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgdmlld0JveD0iMCAwIDY0IDY0Ij48cmVjdCB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHJ4PSIxMiIgZmlsbD0iIzE1MTUxNSIvPjxwYXRoIGQ9Ik0xNSA0N1YxOWwxNyAxNyAxNy0xN3YyOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjMyIiBjeT0iMzYiIHI9IjYiIGZpbGw9IiM4Yjk3ZjUiLz48L3N2Zz4=">
-<meta name="claude:search" content="Company website for Mahika Tech, a software consultancy offering identity and access management, Node.js and GraphQL APIs, and AWS work. Black and white corporate one-page site with a large banner, service cards, industries, key facts and contact details.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{background:#fff;color:#151515;font:17px/1.65 Manrope,system-ui,sans-serif}
-.w{max-width:1180px;margin:auto;padding-left:24px;padding-right:24px}a{color:inherit;text-decoration:none}ul{list-style:none}
-h1,h2,h3{line-height:1.18;font-weight:600;letter-spacing:-.02em}h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin-bottom:16px}
-section{padding-top:88px;padding-bottom:88px;scroll-margin-top:70px}.sub{color:#555;max-width:62ch;margin-bottom:40px}
-.g{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.btn{display:inline-block;background:#151515;color:#fff;padding:14px 28px;font-weight:600;font-size:.95rem}
-.bar{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;z-index:2}
-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;min-height:74px;padding-top:8px;padding-bottom:8px}
-nav b{font-size:1.35rem;letter-spacing:-.03em}nav b span{font-weight:400}nav div a{margin-right:26px;font-size:.95rem;font-weight:500}nav div a.btn{margin:0;padding:10px 20px;color:#fff}
-.hero{background:#0c0c10;color:#fff;position:relative;overflow:hidden}
-.hero svg{position:absolute;right:0;top:0;height:100%;width:48%;opacity:.7}
-.hero .w{position:relative;padding-top:130px;padding-bottom:130px}.hero h1{font-size:clamp(2.2rem,5.2vw,3.9rem);max-width:17ch}
-.hero p{color:#cfcfd6;max-width:52ch;margin:22px 0 34px}.hero .btn{background:#fff;color:#151515}
-.card{border:1px solid #e8e8e8;display:flex;flex-direction:column}.art{height:150px;display:grid;place-items:center;color:#fff;font-size:2rem;font-weight:700}
-.a1{background:linear-gradient(135deg,#151515,#3b4a8c)}.a2{background:linear-gradient(135deg,#151515,#1f6f78)}.a5{background:linear-gradient(135deg,#151515,#4a5a2b)}.a4{background:linear-gradient(135deg,#151515,#6b2f5c)}.a3{background:linear-gradient(135deg,#151515,#7a4a2b)}
-.card>div:last-child{padding:28px;flex:1}.card h3{margin-bottom:14px;font-size:1.35rem}.card li{border-top:1px solid #eee;padding:8px 0;font-size:.95rem;color:#444}
-.card p a,.more{display:inline-block;margin-top:14px;font-weight:700;border-bottom:2px solid #151515;font-size:.92rem}
-.soft{background:#f4f4f4}.ind{border-top:3px solid #151515;padding-top:20px}.ind h3{margin-bottom:10px;font-size:1.2rem}.ind p{color:#555;font-size:.95rem}
-.split{display:grid;gap:48px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
-.facts{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:40px}.facts b{display:block;font-size:3rem;line-height:1.1;font-weight:700}.facts span{color:#555;font-size:.93rem}
-.case{background:#fff;padding:30px;border:1px solid #e8e8e8}.tag{font-size:.75rem;text-transform:uppercase;letter-spacing:.09em;color:#666;margin-bottom:12px}.case h3{font-size:1.2rem;margin-bottom:10px}.case p:last-child{color:#555;font-size:.95rem}
-.tech{display:flex;flex-wrap:wrap;gap:12px}.tech li{border:1px solid #ddd;padding:12px 22px;font-weight:600;font-size:.95rem}
-.cta{background:#151515;color:#fff;text-align:center}.cta p{color:#ccc;margin-bottom:30px}.cta .btn{background:#fff;color:#151515;margin:6px}
-footer{background:#0c0c10;color:#aaa;font-size:.9rem;padding:56px 0 28px}footer h3{color:#fff;font-size:1rem;margin-bottom:12px}footer a{display:block;margin-bottom:6px;overflow-wrap:anywhere}footer .copy{border-top:1px solid #292930;margin-top:36px;padding-top:20px}
-@media (max-width:700px){.hero svg{width:100%;opacity:.25}.hero .w{padding-top:80px;padding-bottom:80px}.bar{position:static}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-label{display:block;font-weight:600;font-size:.9rem;margin-bottom:16px}
-input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #ccc;font:inherit;font-weight:400;background:#fff;color:#151515}
-button.btn{border:0;cursor:pointer;font-family:inherit}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f4f4;padding:16px;margin:16px 0;font:inherit;font-size:.92rem}
-#services .g:first-of-type{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}#services .card{flex:0 1 340px}
-#industries .g{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
-nav div{display:flex;flex-wrap:wrap;align-items:center;row-gap:8px}nav .logo,footer .logo{display:flex;align-items:center;gap:10px}nav div a.logo{margin:0}
-
-:root{--blue:#3b4a8c;--blue2:#5b6bc0}
-.btn{background:var(--blue)}
-.hero .btn{background:#fff;color:#151515}
-.cta .btn{background:#fff;color:#151515}
-h2{color:#151515} h2::after{content:"";display:block;width:56px;height:4px;background:var(--blue2);margin-top:12px;border-radius:2px}
-.cta h2::after{margin-left:auto;margin-right:auto}
-.card h3{color:var(--blue)}
-.ind{border-top-color:var(--blue2)}
-.trust{margin-top:22px;color:#cfcfd6;font-size:.95rem;font-weight:600}
-.art{font-size:1.15rem;letter-spacing:.02em;text-align:center;padding:12px}
-.art span{display:block;font-size:2.2rem;line-height:1;margin-bottom:8px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mahika Tech | Node.js, AWS, ERP & API Modernisation</title>
+  <meta name="description" content="Mahika Tech helps growing businesses build ERP software, modernise Node.js and GraphQL APIs, and deliver secure AWS solutions. Based in Gandhinagar, Gujarat.">
+  <meta name="theme-color" content="#101827">
+  <style>
+    :root{--ink:#142033;--muted:#596579;--navy:#101827;--blue:#3157d5;--blue2:#5578ed;--pale:#f4f7fc;--line:#e3e8f1;--white:#fff;--green:#13795b}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font:16px/1.7 Inter,Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    h1,h2,h3{line-height:1.18;letter-spacing:-.035em}
+    h1{font-size:clamp(2.5rem,6vw,4.5rem);max-width:850px}
+    h2{font-size:clamp(2rem,4vw,2.8rem);margin-bottom:14px}
+    h3{font-size:1.2rem}
+    p{color:var(--muted)}
+    .section{padding:88px 0}
+    .eyebrow{display:inline-block;color:var(--blue);font-size:.78rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:14px}
+    .lead{font-size:1.1rem;max-width:690px;margin-top:20px}
+    .section-intro{max-width:720px;margin-bottom:38px}
+    .section-intro p{margin-top:12px}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:10px;font-size:1.25rem;font-weight:800;letter-spacing:-.04em;white-space:nowrap}
+    .brand-mark{width:38px;height:38px;border-radius:11px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900}
+    .brand span span{font-weight:500;color:var(--blue)}
+    .navlinks{display:flex;align-items:center;gap:24px;font-size:.92rem;font-weight:650}
+    .navlinks a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:#fff;padding:13px 21px;border-radius:8px;font-weight:750;font-size:.94rem;border:1px solid var(--blue);transition:.2s}
+    .btn:hover{background:#2446b8;transform:translateY(-1px)}
+    .btn.light{background:#fff;color:var(--navy);border-color:#fff}
+    .btn.outline{background:transparent;color:var(--blue);border-color:#b9c7f5}
+    .hero{background:radial-gradient(circle at 85% 20%,#263b72 0,transparent 34%),linear-gradient(120deg,#101827,#17294b);color:#fff;padding:112px 0 100px;overflow:hidden}
+    .hero p{color:#d2d9e8}
+    .hero .eyebrow{color:#a9bcff}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+    .hero-note{margin-top:38px;font-size:.9rem;color:#d2d9e8}
+    .trust-strip{border-bottom:1px solid var(--line);background:#fff}
+    .trust-items{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0}
+    .trust-items div{font-size:.9rem;font-weight:700;color:#344158}
+    .trust-items strong{color:var(--blue);margin-right:7px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{border:1px solid var(--line);border-radius:13px;padding:27px;background:#fff;box-shadow:0 8px 24px rgba(20,32,51,.035)}
+    .card-icon{width:44px;height:44px;border-radius:12px;background:#edf1ff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:1.15rem;margin-bottom:20px}
+    .card h3{margin-bottom:10px}
+    .card p{font-size:.95rem}
+    .card ul{margin-top:15px;padding-left:18px;color:#46536a;font-size:.92rem}
+    .card li{margin:6px 0}
+    .soft{background:var(--pale)}
+    .erp-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center}
+    .module-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .module{padding:17px;border:1px solid var(--line);border-radius:10px;background:#fff}
+    .module strong{display:block;margin-bottom:4px}
+    .module p{font-size:.88rem}
+    .pill-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .pill{padding:9px 13px;border:1px solid #dce3f1;border-radius:999px;background:#fff;color:#3e4a60;font-size:.88rem;font-weight:650}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .step{border-top:3px solid var(--blue2);padding-top:18px}
+    .step b{display:block;color:var(--blue);font-size:.8rem;letter-spacing:.1em;margin-bottom:9px}
+    .step p{font-size:.93rem;margin-top:7px}
+    .industries{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+    .industry{padding:20px 16px;border:1px solid var(--line);border-radius:10px;background:#fff}
+    .industry h3{font-size:1rem;margin-bottom:7px}
+    .industry p{font-size:.86rem}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .stat{padding:20px;border:1px solid var(--line);border-radius:10px}
+    .stat strong{display:block;font-size:2rem;line-height:1.2;color:var(--blue)}
+    .stat span{font-size:.86rem;color:var(--muted)}
+    .work-note{font-size:.9rem;margin-bottom:24px}
+    .case .tag{font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);font-weight:800;margin-bottom:10px}
+    .case p{font-size:.92rem}
+    .tech{display:flex;flex-wrap:wrap;gap:10px}
+    .tech span{padding:9px 13px;border:1px solid var(--line);border-radius:8px;font-size:.9rem;font-weight:650;color:#3f4b60;background:#fff}
+    .cta{background:var(--navy);color:#fff;text-align:center;padding:72px 0}
+    .cta p{color:#d2d9e8;max-width:650px;margin:14px auto 26px}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}
+    .contact-detail{margin-top:22px}
+    .contact-detail strong{display:block;color:var(--ink)}
+    .contact-detail a{color:var(--blue);overflow-wrap:anywhere}
+    form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    label{display:block;font-size:.88rem;font-weight:700;color:#344158}
+    label.full{grid-column:1/-1}
+    input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px 13px;border:1px solid #ccd5e3;border-radius:7px;font:inherit;color:var(--ink);background:#fff}
+    input:focus,select:focus,textarea:focus{outline:3px solid #dce5ff;border-color:var(--blue)}
+    textarea{min-height:125px;resize:vertical}
+    form button{justify-self:start;cursor:pointer}
+    .form-note{font-size:.82rem;margin-top:12px}
+    footer{background:#0b1220;color:#c2cad8;padding:42px 0 24px}
+    .footer-row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+    footer p{color:#aeb8ca;font-size:.9rem}
+    footer a{color:#fff}
+    .copyright{border-top:1px solid #293348;margin-top:30px;padding-top:18px;font-size:.82rem;color:#9da9bd}
+    @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.industries{grid-template-columns:repeat(3,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.erp-layout,.about-grid,.contact-grid{grid-template-columns:1fr;gap:32px}}
+    @media(max-width:680px){.wrap{width:min(100% - 30px,1160px)}.section{padding:65px 0}.hero{padding:78px 0}.navlinks{gap:12px;overflow-x:auto;font-size:.82rem}.navlinks .nav-cta{display:none}.trust-items{grid-template-columns:1fr;gap:8px}.grid,.industries,.steps{grid-template-columns:1fr}.module-grid{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}form{grid-template-columns:1fr}label.full{grid-column:auto}.brand{font-size:1.1rem}}
+  </style>
 </head>
 <body>
-<div class="bar"><nav class="w"><a class="logo" href="#home"><svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#151515"/><path d="M15 47V19l17 17 17-17v28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="36" r="6" fill="#8b97f5"/></svg><b>Mahika <span>Tech</span></b></a><div><a href="#services">Services</a><a href="#erp">ERP</a><a href="#industries">Industries</a><a href="#expertise">Expertise</a><a href="#about">About</a><a href="#work">Work</a><a class="btn" href="#contact">Contact us</a></div></nav></div>
+  <div class="topbar">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">M</span><span>Mahika <span>Tech</span></span></a>
+      <div class="navlinks">
+        <a href="#services">Services</a><a href="#erp">ERP</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact" class="btn nav-cta">Discuss a project</a>
+      </div>
+    </nav>
+  </div>
 
-<main id="home">
-<header class="hero">
-<svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g stroke="#5b6bc0" stroke-width="1" fill="none"><path d="M60 380L180 240L300 310L400 140L540 210M180 240L250 90L400 140L520 50M300 310L450 390L540 210M60 380L230 450L450 390M250 90L90 130L180 240"/></g><g fill="#9fa8ff"><circle cx="60" cy="380" r="5"/><circle cx="180" cy="240" r="9"/><circle cx="300" cy="310" r="6"/><circle cx="400" cy="140" r="11"/><circle cx="540" cy="210" r="6"/><circle cx="250" cy="90" r="5"/><circle cx="520" cy="50" r="4"/><circle cx="450" cy="390" r="8"/><circle cx="230" cy="450" r="4"/><circle cx="90" cy="130" r="4"/></g></svg>
-<div class="w"><h1>Fast, secure APIs and ERP for growing business</h1><p>ERP, Node.js APIs, GraphQL migration and AWS support from a Gandhinagar software consultancy.</p><a class="btn" href="#services">Know more</a><p class="trust">20+ years experience &nbsp;|&nbsp; Banking, Healthcare, E-commerce &nbsp;|&nbsp; AWS Certified</p></div>
-</header>
+  <main id="home">
+    <header class="hero">
+      <div class="wrap">
+        <span class="eyebrow">Software engineering · Gandhinagar, India</span>
+        <h1>Build better business software. Modernise with confidence.</h1>
+        <p class="lead">Mahika Tech helps businesses build practical ERP systems, develop reliable Node.js and GraphQL APIs, and modernise applications on AWS—with clear scope and hands-on engineering.</p>
+        <div class="hero-actions">
+          <a class="btn light" href="#contact">Discuss your project <span aria-hidden="true">→</span></a>
+          <a class="btn outline" href="#services" style="color:#fff;border-color:#7183a7">Explore services</a>
+        </div>
+        <p class="hero-note">23+ years of founder experience &nbsp;·&nbsp; AWS Certified Solutions Architect – Associate &nbsp;·&nbsp; Backend, cloud and product engineering</p>
+      </div>
+    </header>
 
-<section id="services" class="w"><h2>Our services</h2><p class="sub">From first build to long-term support.</p><div class="g">
-<article class="card"><div class="art a2"> <span>▦</span>ERP</div><div><h3>ERP software</h3><ul><li>Sales, Purchase and Inventory</li><li>Master data and Basic HR</li><li>Multi-tenant, for all business types</li></ul><p><a href="#erp">See ERP modules</a></p></div></article><article class="card"><div class="art a4"> <span>◐</span>Web</div><div><h3>Website development</h3><ul><li>Business websites</li><li>React web applications</li><li>Multi-tenant applications</li></ul><p><a href="#contact">Discuss this</a></p></div></article>
-<article class="card"><div class="art a5"> <span>⇄</span>Migration</div><div><h3>Legacy application migration</h3><ul><li>Legacy PHP applications to Node.js</li><li>REST APIs to GraphQL</li><li>Phased migration to AWS</li></ul><p><a href="#contact">Discuss this</a></p></div></article>
-<article class="card"><div class="art a2"> <span>{ }</span>APIs</div><div><h3>API development</h3><ul><li>REST and GraphQL APIs</li><li>Node.js and TypeScript services</li><li>Serverless and event-driven microservices</li><li>Stripe and third-party integrations</li></ul><p><a href="#contact">Discuss this</a></p></div></article>
-<article class="card"><div class="art a3"> <span>◎</span>Support</div><div><h3>Maintenance and observability</h3><ul><li>Bug fixes and upgrades</li><li>Logs, metrics and dashboards</li><li>Alerting and incident follow-up</li></ul><p><a href="#contact">Discuss this</a></p></div></article>
-<article class="card"><div class="art a1"> <span>✦</span>AI</div><div><h3>AI solutions</h3><ul><li>LLM integration</li><li>Retrieval-augmented generation (RAG)</li><li>Embeddings and vector search</li></ul><p><a href="#contact">Discuss this</a></p></div></article>
-</div>
-<h3 style="margin:56px 0 20px;font-size:1.4rem">Also available</h3><div class="g">
-<div class="ind"><h3>Identity and access</h3><p>Okta integration, single sign-on and user lifecycle automation.</p></div>
-<div class="ind"><h3>AWS and DevOps</h3><p>Serverless and container deployments, CI/CD with security gates.</p></div>
-<div class="ind"><h3>E-commerce</h3><p>Online stores, payment and order APIs.</p></div>
-</div></section>
+    <div class="trust-strip">
+      <div class="wrap trust-items">
+        <div><strong>01</strong> ERP and business applications</div>
+        <div><strong>02</strong> Node.js, TypeScript and GraphQL</div>
+        <div><strong>03</strong> AWS modernisation and support</div>
+      </div>
+    </div>
 
-<section id="erp" class="w"><h2>Our ERP</h2><p class="sub">One simple ERP for all business types. Start with only needed modules. Add more later.</p><div class="g">
-<div class="ind"><h3>Core and Master</h3><p>Company, users, roles, customers, suppliers and products.</p></div>
-<div class="ind"><h3>Sales</h3><p>Quotation, sales order and invoice.</p></div>
-<div class="ind"><h3>Purchase</h3><p>Purchase order, goods receipt and supplier bill.</p></div>
-<div class="ind"><h3>Inventory</h3><p>Stock, warehouse and stock movement.</p></div>
-<div class="ind"><h3>Basic HR</h3><p>Employee, attendance and leave.</p></div>
-<div class="ind"><h3>Reports</h3><p>Simple reports for owner and manager.</p></div>
-</div></section>
-<section id="industries" class="soft"><div class="w"><h2>Industries we serve</h2><p class="sub">Where our skills fit best.</p><div class="g">
-<div class="ind"><h3>Healthcare</h3><p>Identity for protected health data, audit logging and HIPAA-driven delivery.</p></div>
-<div class="ind"><h3>Banking and finance</h3><p>API modernisation from legacy REST to GraphQL.</p></div>
-<div class="ind"><h3>Retail and food</h3><p>Full-stack web applications and backend services.</p></div>
-<div class="ind"><h3>Media and publishing</h3><p>Multi-tenant publishing platforms and content APIs.</p></div>
-<div class="ind"><h3>E-commerce</h3><p>Storefronts, product and order APIs, and payment integrations.</p></div>
-</div></div></section>
+    <section class="section wrap" id="services">
+      <div class="section-intro"><span class="eyebrow">What we do</span><h2>Engineering services for your next stage</h2><p>Get focused delivery for a new product, a difficult integration, or an application that needs modernisation.</p></div>
+      <div class="grid">
+        <article class="card"><div class="card-icon">▦</div><h3>ERP software</h3><p>Streamline day-to-day business operations with connected modules that can grow with your company.</p><ul><li>Sales, purchase and inventory</li><li>Customers, suppliers and products</li><li>Basic HR, roles and reports</li></ul></article>
+        <article class="card"><div class="card-icon">{ }</div><h3>Backend and API development</h3><p>Build maintainable services and integrations around your business workflows.</p><ul><li>Node.js and TypeScript</li><li>REST and GraphQL APIs</li><li>Payments and third-party integrations</li></ul></article>
+        <article class="card"><div class="card-icon">⇄</div><h3>Application modernisation</h3><p>Improve existing systems in manageable phases instead of taking unnecessary replacement risk.</p><ul><li>PHP to Node.js migration</li><li>REST to GraphQL migration</li><li>Architecture and performance improvements</li></ul></article>
+        <article class="card"><div class="card-icon">☁</div><h3>AWS and DevOps</h3><p>Deploy and operate applications with practical cloud architecture and delivery automation.</p><ul><li>Serverless and container workloads</li><li>CI/CD and security checks</li><li>Monitoring, logs and alerting</li></ul></article>
+        <article class="card"><div class="card-icon">✦</div><h3>AI and RAG prototypes</h3><p>Explore useful AI features grounded in your business data and workflows.</p><ul><li>LLM integrations</li><li>RAG and vector search</li><li>Embeddings and retrieval workflows</li></ul></article>
+        <article class="card"><div class="card-icon">↻</div><h3>Maintenance and support</h3><p>Keep business-critical applications stable, observable and easier to maintain.</p><ul><li>Bug fixes and upgrades</li><li>Performance and reliability reviews</li><li>Incident follow-up and improvements</li></ul></article>
+      </div>
+    </section>
 
-<section id="about" class="w"><div class="split"><h2>Who is Mahika Tech</h2><p>Mahika Tech is a software consultancy in Gandhinagar, Gujarat. It is led by a senior engineer with more than 23 years in software development. We keep scope clear, build security in from the start, and hand over systems your team can run. Our founder is an AWS Certified Solutions Architect – Associate and has led teams of 8–10 engineers across the US and India.</p></div>
-<div class="facts"><div><b>23+</b><span>Years of founder experience</span></div><div><b>16</b><span>Legacy APIs migrated to GraphQL</span></div><div><b>~25%</b><span>Lower latency after that migration</span></div><div><b>~40%</b><span>Less over- and under-fetching</span></div><div><b>~20%</b><span>Infrastructure cost saved with AWS serverless</span></div><div><b>100+</b><span>Health systems on an identity platform he worked on</span></div></div></section>
+    <section class="section soft" id="erp">
+      <div class="wrap erp-layout">
+        <div>
+          <span class="eyebrow">Mahika Tech ERP</span>
+          <h2>One connected view of your business</h2>
+          <p>Start with the modules you need today and add capabilities as your operations grow. We can discuss your current process and identify a sensible first phase.</p>
+          <div class="pill-list"><span class="pill">Modular approach</span><span class="pill">Role-based access</span><span class="pill">Business reports</span><span class="pill">Multi-company direction</span></div>
+          <p style="margin-top:24px"><a class="btn" href="#contact">Request an ERP discussion →</a></p>
+        </div>
+        <div class="module-grid">
+          <div class="module"><strong>Core and master data</strong><p>Company, users, roles, customers, suppliers and products.</p></div>
+          <div class="module"><strong>Sales</strong><p>Quotations, sales orders and invoices.</p></div>
+          <div class="module"><strong>Purchase</strong><p>Purchase orders, goods receipts and supplier bills.</p></div>
+          <div class="module"><strong>Inventory</strong><p>Stock, warehouses and stock movements.</p></div>
+          <div class="module"><strong>Basic HR</strong><p>Employee, attendance and leave records.</p></div>
+          <div class="module"><strong>Reports</strong><p>Operational reports for owners and managers.</p></div>
+        </div>
+      </div>
+    </section>
 
-<section id="work" class="soft"><div class="w"><h2>Selected work</h2><p class="sub">From our founder's earlier roles and engineering projects.</p><div class="g">
-<div class="case"><p class="tag">API modernisation</p><h3>REST to GraphQL</h3><p>Moved 16 legacy REST APIs to GraphQL, reducing latency by about 25% and over- and under-fetching by about 40%.</p></div>
-<div class="case"><p class="tag">Identity</p><h3>Central identity broker</h3><p>One multi-tenant, standards-based API in front of Okta cut new app integration from 3 weeks to 2 days.</p></div>
-<div class="case"><p class="tag">Security</p><h3>Secure delivery pipeline</h3><p>Blocking checks for secrets, code, dependencies, containers and infrastructure.</p></div>
-<div class="case"><p class="tag">Payments</p><h3>Food ordering and payments</h3><p>Ordering and Stripe payment APIs for global restaurant brands across Asia and Europe.</p></div>
-<div class="case"><p class="tag">Media</p><h3>Multi-tenant news publishing</h3><p>A platform for 100+ independent media organisations, with separate users and content for each, built for a global media company.</p></div>
-<div class="case"><p class="tag">AI project</p><h3>Incident analysis assistant</h3><p>A tool that uses RAG and pgvector to find similar past incidents from Node.js errors and logs.</p></div>
-</div></div></section>
+    <section class="section wrap">
+      <div class="section-intro"><span class="eyebrow">How we work</span><h2>A clear path from discussion to delivery</h2><p>Small, understandable steps help keep expectations, cost and delivery aligned.</p></div>
+      <div class="steps">
+        <div class="step"><b>STEP 01</b><h3>Understand</h3><p>Discuss the business problem, users, current system and constraints.</p></div>
+        <div class="step"><b>STEP 02</b><h3>Define</h3><p>Agree the scope, priorities, approach and delivery milestones.</p></div>
+        <div class="step"><b>STEP 03</b><h3>Build</h3><p>Develop in focused increments with regular reviews and testing.</p></div>
+        <div class="step"><b>STEP 04</b><h3>Support</h3><p>Hand over clearly and discuss ongoing maintenance where needed.</p></div>
+      </div>
+    </section>
 
-<section id="expertise" class="w"><h2>Our expertise</h2><p class="sub">Core skills: Node.js, TypeScript, JavaScript, AWS, REST APIs and GraphQL.</p><ul class="tech"><li>Node.js</li><li>TypeScript</li><li>JavaScript</li><li>AWS</li><li>REST APIs</li><li>GraphQL</li><li>React</li><li>Multi-tenant architecture</li><li>Okta</li><li>PostgreSQL</li><li>MongoDB</li><li>Docker</li><li>GitHub Actions</li><li>NestJS</li><li>Next.js</li><li>DynamoDB</li><li>Redis</li><li>Microservices</li><li>Serverless</li><li>Event-driven architecture</li><li>Stripe</li><li>OpenAI API</li></ul></section>
+    <section class="section soft" id="industries">
+      <div class="wrap">
+        <div class="section-intro"><span class="eyebrow">Experience areas</span><h2>Technology for demanding business environments</h2><p>Engineering experience across systems where reliability, integration and data handling matter.</p></div>
+        <div class="industries">
+          <div class="industry"><h3>Banking and finance</h3><p>API modernisation and backend services.</p></div>
+          <div class="industry"><h3>Healthcare</h3><p>Identity integrations and audit-aware systems.</p></div>
+          <div class="industry"><h3>Retail and food</h3><p>Ordering, payment and operational APIs.</p></div>
+          <div class="industry"><h3>Media</h3><p>Multi-tenant publishing and content platforms.</p></div>
+          <div class="industry"><h3>E-commerce</h3><p>Storefront, product and order integrations.</p></div>
+        </div>
+      </div>
+    </section>
 
-<section id="talk" class="cta"><div class="w"><h2>Let's talk</h2><p>Tell us what you are building or fixing.</p><a class="btn" href="#contact">Send us your details</a></div></section>
-</main>
+    <section class="section wrap" id="about">
+      <div class="about-grid">
+        <div><span class="eyebrow">About Mahika Tech</span><h2>Senior engineering experience, practical delivery</h2><p>Mahika Tech is a software consultancy based in Gandhinagar, Gujarat, led by a senior software engineer with more than 23 years of experience. The focus is on clear communication, secure engineering practices and systems that teams can operate and maintain.</p><p style="margin-top:16px">The founder is an AWS Certified Solutions Architect – Associate and has led engineering teams of 8–10 people across the US and India.</p></div>
+        <div class="stats">
+          <div class="stat"><strong>23+</strong><span>Years of founder experience</span></div>
+          <div class="stat"><strong>16</strong><span>Legacy APIs migrated to GraphQL in a prior project</span></div>
+          <div class="stat"><strong>~25%</strong><span>Latency reduction reported on that migration</span></div>
+          <div class="stat"><strong>~40%</strong><span>Reduction in over- and under-fetching reported on that migration</span></div>
+        </div>
+      </div>
+    </section>
 
+    <section class="section soft" id="work">
+      <div class="wrap">
+        <div class="section-intro"><span class="eyebrow">Selected experience</span><h2>Examples of engineering work</h2><p class="work-note">The examples below describe work from the founder’s earlier professional roles and engineering projects; they are not presented as Mahika Tech client engagements.</p></div>
+        <div class="grid">
+          <article class="card case"><div class="tag">API modernisation</div><h3>REST to GraphQL</h3><p>Migrated 16 legacy REST APIs to GraphQL, with reported improvements of about 25% in latency and 40% in over- and under-fetching.</p></article>
+          <article class="card case"><div class="tag">Identity integration</div><h3>Central identity broker</h3><p>Designed a multi-tenant API layer in front of Okta, reducing a new application integration process from weeks to days.</p></article>
+          <article class="card case"><div class="tag">Secure delivery</div><h3>CI/CD security checks</h3><p>Introduced pipeline checks covering secrets, source code, dependencies, containers and infrastructure.</p></article>
+          <article class="card case"><div class="tag">Payments</div><h3>Food ordering and payments</h3><p>Worked on ordering and Stripe payment APIs for restaurant brands operating across multiple markets.</p></article>
+          <article class="card case"><div class="tag">Media platform</div><h3>Multi-tenant publishing</h3><p>Worked on a publishing platform supporting more than 100 independent media organisations.</p></article>
+          <article class="card case"><div class="tag">AI prototype</div><h3>Incident analysis assistant</h3><p>Built an engineering prototype using retrieval-augmented generation and pgvector to find similar historical incidents.</p></article>
+        </div>
+      </div>
+    </section>
 
-<main id="contact-page" hidden><section class="w split">
-<div><h1 style="font-size:2.4rem;margin-bottom:16px">Contact us</h1><p class="sub">Tell us about your project. Fields marked * are required.</p>
-<p><b>Email</b><br>yashvanty@gmail.com</p><p style="margin-top:14px"><b>Phone</b><br>+91 96010 62671</p><p style="margin-top:14px"><b>Office</b><br>Gandhinagar, Gujarat, India</p></div>
-<div><form id="f" action="https://formsubmit.co/yashvanty@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="Mahika Tech website enquiry">
-<input type="hidden" name="_captcha" value="false">
-<input type="hidden" name="_next" value="https://www.mahikatech.com/#contact">
-<input type="hidden" name="_template" value="table">
-<label>Name *<input id="name" name="name" required autocomplete="name"></label>
-<label>Email *<input id="email" name="email" type="email" required autocomplete="email"></label>
-<label>Phone<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
-<label>Company<input id="company" name="company" autocomplete="organization"></label>
-<label>Service *<select id="service" name="service" required><option value="">Select one</option><option>ERP software</option><option>Website development</option><option>Legacy application migration</option><option>API development</option><option>Maintenance and observability</option><option>Identity and access</option><option>AWS and DevOps</option><option>E-commerce</option><option>AI solutions</option><option>Something else</option></select></label>
-<label>Message *<textarea id="message" name="message" rows="5" required></textarea></label>
-<button class="btn" type="submit" id="sendBtn">Send message</button>
-</form>
-<div id="out" hidden style="margin-top:24px"><p id="status"><b>Sending...</b></p></div>
-</div></section></main>
+    <section class="section wrap" id="expertise">
+      <div class="section-intro"><span class="eyebrow">Technology</span><h2>Tools and platforms</h2><p>Choose the right technology for the problem rather than forcing every project into the same stack.</p></div>
+      <div class="tech">
+        <span>Node.js</span><span>TypeScript</span><span>JavaScript</span><span>NestJS</span><span>React</span><span>Next.js</span><span>AWS</span><span>REST APIs</span><span>GraphQL</span><span>PostgreSQL</span><span>MongoDB</span><span>DynamoDB</span><span>Redis</span><span>Docker</span><span>GitHub Actions</span><span>Okta</span><span>Stripe</span><span>OpenAI API</span><span>pgvector</span><span>Microservices</span>
+      </div>
+    </section>
 
-<footer><div class="w"><div class="g">
-<div><h3 class="logo"><svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" aria-hidden="true" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#2a2a33"/><path d="M15 47V19l17 17 17-17v28" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="36" r="6" fill="#8b97f5"/></svg>Mahika Tech</h3><p>Web, API and migration engineering.</p></div>
-<div><h3>Explore</h3><a href="#services">Services</a><a href="#erp">ERP</a><a href="#industries">Industries</a><a href="#work">Work</a></div>
-<div><h3>Contact</h3><a href="mailto:yashvanty@gmail.com">yashvanty@gmail.com</a><a href="tel:+919601062671">+91 96010 62671</a><p>Gandhinagar, Gujarat, India</p></div>
-</div><p class="copy">© 2026 Mahika Tech</p></div></footer>
-<script>
-$('f').addEventListener('submit',()=>{$('out').hidden=false;$('status').innerHTML='<b>Sending...</b>';$('sendBtn').disabled=true;$('sendBtn').textContent='Sending...';});
-if(!r.ok) throw new Error('fail');
-$('status').innerHTML='<b>Thank you. Your message is sent.</b> We will reply soon.';$('f').reset();
-}catch(err){$('status').innerHTML='<b>Sorry, message not sent.</b> Please email yashvanty@gmail.com';}
-$('sendBtn').disabled=false;$('out').scrollIntoView({block:'nearest'})});
-const save=()=>Object.fromEntries(ids.map(i=>[i,$(i).value]));
-window.claude?.hot?.snapshot(save);
-const boot=d=>{ids.forEach(i=>{if(d&&d[i])$(i).value=d[i]});route()};
-window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data)
-</script>
+    <section class="cta">
+      <div class="wrap"><span class="eyebrow" style="color:#a9bcff">Have a project in mind?</span><h2>Let's work through the right next step.</h2><p>Share what you are trying to build, integrate or improve. We can discuss the requirements and a practical way forward.</p><a class="btn light" href="#contact">Start a conversation →</a></div>
+    </section>
+
+    <section class="section wrap" id="contact">
+      <div class="contact-grid">
+        <div><span class="eyebrow">Contact</span><h2>Tell us what you need</h2><p>Share a few details about your project. We’ll use them to understand the requirement and respond.</p>
+          <div class="contact-detail"><strong>Email</strong><a href="mailto:yashvanty@gmail.com">yashvanty@gmail.com</a></div>
+          <div class="contact-detail"><strong>Phone</strong><a href="tel:+919601062671">+91 96010 62671</a></div>
+          <div class="contact-detail"><strong>Location</strong><span>Gandhinagar, Gujarat, India</span></div>
+        </div>
+        <div>
+          <form action="https://formsubmit.co/yashvanty@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Mahika Tech website enquiry">
+            <input type="hidden" name="_captcha" value="true">
+            <input type="hidden" name="_template" value="table">
+            <label>Name *<input name="name" required autocomplete="name"></label>
+            <label>Email *<input name="email" type="email" required autocomplete="email"></label>
+            <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+            <label>Company<input name="company" autocomplete="organization"></label>
+            <label class="full">What do you need help with? *
+              <select name="service" required><option value="">Select a service</option><option>ERP software</option><option>Backend / API development</option><option>Application modernisation</option><option>AWS and DevOps</option><option>AI / RAG prototype</option><option>Maintenance and support</option><option>Other</option></select>
+            </label>
+            <label class="full">Project details *<textarea name="message" required placeholder="Briefly describe your requirement, current system and expected outcome."></textarea></label>
+            <div class="full"><button class="btn" type="submit">Send enquiry →</button><p class="form-note">Submitting this form will send your enquiry to Mahika Tech by email. The form service may ask you to activate the address the first time it is used.</p></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-row"><div><a class="brand" href="#home" style="color:#fff"><span class="brand-mark">M</span><span>Mahika <span>Tech</span></span></a><p style="margin-top:12px">ERP, backend engineering and cloud modernisation.</p></div><div><p>Gandhinagar, Gujarat, India</p><p><a href="mailto:yashvanty@gmail.com">yashvanty@gmail.com</a> · <a href="tel:+919601062671">+91 96010 62671</a></p></div></div>
+      <div class="copyright">© 2026 Mahika Tech. All rights reserved.</div>
+    </div>
+  </footer>
 </body>
 </html>
