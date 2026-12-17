@@ -263,8 +263,11 @@ document.getElementById('enquiryForm').addEventListener('submit', async (e) => {
   btn.disabled = true; btn.textContent = 'Sending...'; status.textContent = '';
   const data = new FormData(form);
   data.append('access_key', '8d98a08b-8c6b-4f51-b381-353e53bd0f49');
-  data.append('subject', 'New Mahika Tech website enquiry');
+  const name = data.get('name') || 'Visitor';
+  const service = data.get('service') || 'Enquiry';
+  data.append('subject', 'Mahika Tech enquiry: ' + name + ' - ' + service);
   data.append('from_name', 'Mahika Tech Website');
+  data.append('replyto', data.get('email') || '');
   try {
     const res = await fetch('https://api.web3forms.com/submit', {method:'POST', body:data});
     const out = await res.json();
