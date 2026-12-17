@@ -271,7 +271,7 @@ document.getElementById('enquiryForm').addEventListener('submit', async (e) => {
   try {
     const res = await fetch('https://api.web3forms.com/submit', {method:'POST', body:data});
     const out = await res.json();
-    if (out.success) { status.textContent = 'Thank you. Your message is sent.'; status.style.color='#13795b'; form.reset(); }
+    if (out.success) { status.textContent = 'Thank you. Your message is sent.'; status.style.color='#13795b'; form.reset(); setTimeout(() => { status.textContent = ''; }, 5000); }
     else { status.textContent = 'Sorry, message not sent. Please email us.'; status.style.color='#b42318'; }
   } catch(err) { status.textContent = 'Sorry, message not sent. Please email us.'; status.style.color='#b42318'; }
   btn.disabled = false; btn.textContent = 'Send enquiry →';
