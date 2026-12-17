@@ -122,9 +122,9 @@ h2{color:#151515} h2::after{content:"";display:block;width:56px;height:4px;backg
 <label>Company<input id="company" autocomplete="organization"></label>
 <label>Service *<select id="service" required><option value="">Select one</option><option>ERP software</option><option>Website development</option><option>Legacy application migration</option><option>API development</option><option>Maintenance and observability</option><option>Identity and access</option><option>AWS and DevOps</option><option>E-commerce</option><option>AI solutions</option><option>Something else</option></select></label>
 <label>Message *<textarea id="message" rows="5" required></textarea></label>
-<button class="btn" type="submit">Prepare message</button>
+<button class="btn" type="submit" id="sendBtn">Send message</button>
 </form>
-<div id="out" hidden style="margin-top:24px"><p><b>One more step:</b> your message is not sent yet. Open it in your email app, or copy it and email it to yashvanty@gmail.com.</p><pre id="txt"></pre><a class="btn" id="mail">Open email app</a> <button class="btn" type="button" id="copy">Copy message</button></div>
+<div id="out" hidden style="margin-top:24px"><p id="status"><b>Sending...</b></p></div>
 </div></section></main>
 
 <footer><div class="w"><div class="g">
@@ -137,12 +137,15 @@ const $=i=>document.getElementById(i),ids=['name','email','phone','company','ser
 function route(){const c=location.hash==='#contact';$('home').hidden=c;$('contact-page').hidden=!c;
 if(c)scrollTo(0,0);else{const t=location.hash&&$(location.hash.slice(1));t?t.scrollIntoView():scrollTo(0,0)}}
 addEventListener('hashchange',route);
-$('f').addEventListener('submit',e=>{e.preventDefault();
-const t=ids.map(i=>i[0].toUpperCase()+i.slice(1)+': '+($(i).value||'-')).join('\n');
-$('txt').textContent=t;$('out').hidden=false;
-$('mail').href='mailto:yashvanty@gmail.com?subject='+encodeURIComponent('Website enquiry from '+$('name').value)+'&body='+encodeURIComponent(t);
-$('out').scrollIntoView({block:'nearest'})});
-$('copy').onclick=()=>navigator.clipboard.writeText($('txt').textContent).then(()=>$('copy').textContent='Copied',()=>$('copy').textContent='Select the text and copy');
+$('f').addEventListener('submit',async e=>{e.preventDefault();
+$('out').hidden=false;$('status').innerHTML='<b>Sending...</b>';$('sendBtn').disabled=true;
+const data=Object.fromEntries(ids.map(i=>[i,$(i).value||'-']));
+data._subject='Mahika Tech enquiry from '+data.name;
+try{const r=await fetch('https://formsubmit.co/ajax/yashvanty@gmail.com',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});
+if(!r.ok) throw new Error('fail');
+$('status').innerHTML='<b>Thank you. Your message is sent.</b> We will reply soon.';$('f').reset();
+}catch(err){$('status').innerHTML='<b>Sorry, message not sent.</b> Please email yashvanty@gmail.com';}
+$('sendBtn').disabled=false;$('out').scrollIntoView({block:'nearest'})});
 const save=()=>Object.fromEntries(ids.map(i=>[i,$(i).value]));
 window.claude?.hot?.snapshot(save);
 const boot=d=>{ids.forEach(i=>{if(d&&d[i])$(i).value=d[i]});route()};
