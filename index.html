@@ -648,7 +648,14 @@
         font-size: 1.1rem
       }
     }
-  </style>
+  
+    .about-grid{grid-template-columns:.8fr 1.2fr}.about-grid .stats{grid-column:1/-1}
+    .founder-photo{margin:0}
+    .founder-photo img{width:100%;max-width:340px;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+    .founder-photo figcaption{margin-top:12px;font-size:.92rem;color:var(--muted)}
+    .founder-photo figcaption strong{color:var(--ink);display:block;font-size:1rem}
+    @media(max-width:800px){.founder-photo img{max-width:280px}}
+</style>
 </head>
 
 <body>
@@ -864,10 +871,15 @@
 
     <section class="section wrap" id="about">
       <div class="about-grid">
+        <figure class="founder-photo">
+          <img src="/yashwant.jpg" alt="Yashvant Yadav, Founder of Mahika Tech, Gandhinagar" width="800" height="1000" loading="lazy">
+          <figcaption><strong>Yashvant Yadav</strong>Founder, Mahika Tech · Gandhinagar, Gujarat</figcaption>
+        </figure>
         <div><span class="eyebrow">About Mahika Tech</span>
-          <h2>Senior engineering experience, practical delivery</h2>
-          <p>Mahika Tech builds business websites, web apps, ERP software and backend APIs for clients in India and worldwide. It is led by a senior software engineer with more than 23 years of experience, based in Gandhinagar, India and working remotely.</p>
-          <p style="margin-top:16px">You talk direct with the founder. No sales team, no confusion. The founder is an AWS Certified Solutions Architect – Associate and has led engineering teams of 8–10 people across the US and India.</p>
+          <h2>Hi, I am Yashvant Yadav</h2>
+          <p>I run Mahika Tech from Gandhinagar. I build business websites, web apps, ERP software and Node.js APIs for clients in India and worldwide.</p>
+          <p style="margin-top:16px">You will talk direct to me on call and WhatsApp. No sales team. No confusion. I have 23+ years of software experience, I am AWS Certified Solutions Architect – Associate, and I have led teams of 8–10 people across the US and India.</p>
+          <p style="margin-top:16px"><a class="btn outline" href="https://wa.me/919601062671" target="_blank" rel="noopener">Chat with me on WhatsApp</a></p>
         </div>
         <div class="stats">
           <div class="stat"><strong>23+</strong><span>Years of founder experience</span></div>
