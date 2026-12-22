@@ -845,6 +845,26 @@
         border-radius: 0 !important;
       }
     }
+
+    @media (max-width: 768px) {
+
+      /* Hero ke andar wala WhatsApp button hide, green floating wala rahega */
+      section a[href*="wa.me"]:not([class*="float"]):not([class*="fixed"]):not([class*="sticky"]) {
+        display: none !important;
+      }
+
+      /* Text aur button me gap */
+      .hero p,
+      section:first-of-type p {
+        margin-bottom: 20px !important;
+        line-height: 1.5 !important;
+      }
+
+      .hero,
+      section:first-of-type {
+        padding-bottom: 90px !important;
+      }
+    }
   </style>
 </head>
 
