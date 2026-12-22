@@ -807,6 +807,44 @@
         max-width: calc(100vw - 24px);
       }
     }
+
+    @media (max-width: 768px) {
+
+      /* Header wala blue 【entity-WhatsApp¦canonical_name=WhatsApp】 button hide - mobile pe */
+      header a[href*="wa.me"],
+      nav a[href*="wa.me"] {
+        display: none !important;
+      }
+
+      /* Hero ke button ek ke neeche ek, pura width */
+      .hero a,
+      section:first-of-type a {
+        display: block !important;
+        width: 100% !important;
+        text-align: center;
+        margin: 8px 0 !important;
+      }
+
+      /* Green button content ko na dhake */
+      body {
+        padding-bottom: 76px;
+      }
+
+      a[href*="wa.me"]:not(header a) {
+        font-size: 15px !important;
+        padding: 12px 18px !important;
+        border-radius: 999px !important;
+        box-shadow: 0 4px 16px rgba(0, 0, 0, .25);
+      }
+
+      /* Right side cut fix */
+      .hero,
+      section:first-of-type {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+        border-radius: 0 !important;
+      }
+    }
   </style>
 </head>
 
