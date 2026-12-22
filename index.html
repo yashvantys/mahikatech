@@ -702,63 +702,7 @@
         max-width: 280px
       }
     }
-    /* Mobile fix */
-@media (max-width: 768px) {
-
-  /* 1. Side scroll band */
-  html, body {
-    overflow-x: hidden;
-    width: 100%;
-  }
-    * { box-sizing: border-box; }
-  img { max-width: 100%; height: auto; }
-
-  /* 2. Menu hiding fix */
-  header, nav {
-    height: auto !important;
-    overflow: visible !important;
-    flex-wrap: wrap;
-  }
-  nav ul, .nav-links, .menu {
-    display: flex !important;
-    flex-wrap: wrap;
-    gap: 10px;
-    padding: 10px;
-    position: static !important;
-    height: auto !important;
-  }
-
-  /* 3. WhatsApp button hiding fix */
-  a[href*="wa.me"] {
-    position: fixed !important;
-    bottom: 16px;
-    right: 16px;
-    z-index: 9999 !important;
-    display: block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-  }
-
-  /* 4. ERP 2 button merging fix */
-  .btn, button, a[class*="btn"] {
-    display: block;
-    width: 100%;
-    text-align: center;
-    margin: 8px 0;
-    white-space: normal;
-  }
-
-  /* 5. About content hiding fix */
-  section, .about, .hero, .grid, .container {
-    display: block !important;
-    height: auto !important;
-    max-height: none !important;
-    overflow: visible !important;
-    width: 100%;
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-}
+    
   </style>
 </head>
 
