@@ -704,13 +704,13 @@
       }
     }
 
+    /* FINAL Mobile Fix */
     @media (max-width: 768px) {
 
       html,
       body {
         overflow-x: hidden !important;
-        width: 100% !important;
-        max-width: 100vw !important;
+        width: 100%;
         margin: 0;
       }
 
@@ -726,50 +726,31 @@
         height: auto;
       }
 
-      /* Header / Menu */
-      header,
-      nav,
-      .header,
-      .navbar {
-        width: 100% !important;
-        max-width: 100vw !important;
-        flex-wrap: wrap !important;
-        overflow: hidden !important;
-      }
-
-      nav ul,
-      .nav-links,
-      .menu {
-        display: flex !important;
-        flex-wrap: wrap !important;
-        gap: 8px 12px;
-        width: 100%;
-        padding: 8px 12px;
-        margin: 0;
-        list-style: none;
-      }
-
-      /* Sab 2-column grid ko 1 column karo - About fix */
-      section,
-      .container,
-      .hero,
-      .about {
-        width: 100% !important;
-        max-width: 100vw !important;
-        padding-left: 16px !important;
-        padding-right: 16px !important;
-        overflow: hidden !important;
-      }
-
-      section>div,
-      .about>div,
-      .hero>div {
-        display: block !important;
+      .wrap {
         width: 100% !important;
         max-width: 100% !important;
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+        margin: 0 !important;
       }
 
-      /* Heading cut na ho */
+      /* Menu */
+      .topbar nav.wrap {
+        display: block !important;
+      }
+
+      .navlinks {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 8px 14px !important;
+        margin-top: 10px;
+      }
+
+      .nav-cta {
+        display: none !important;
+      }
+
+      /* Hero */
       h1 {
         font-size: 34px !important;
         line-height: 1.15 !important;
@@ -780,89 +761,49 @@
         line-height: 1.2 !important;
       }
 
-      p {
-        overflow-wrap: break-word;
+      .hero {
+        padding-bottom: 90px !important;
       }
 
-      /* ERP button - ek ke neeche ek */
-      .btn,
-      a[class*="btn"],
-      button {
+      .hero-actions {
         display: block !important;
-        width: 100% !important;
-        max-width: 100%;
-        text-align: center;
-        margin: 8px 0 !important;
-        white-space: normal !important;
+        margin-top: 20px !important;
       }
 
-      /* WhatsApp button - screen ke andar */
-      a[href*="wa.me"] {
-        position: fixed !important;
-        right: 12px !important;
-        bottom: 12px !important;
-        left: auto !important;
-        z-index: 9999 !important;
-        width: auto !important;
-        max-width: calc(100vw - 24px);
-      }
-    }
-
-    @media (max-width: 768px) {
-
-      /* Header wala blue 【entity-WhatsApp¦canonical_name=WhatsApp】 button hide - mobile pe */
-      header a[href*="wa.me"],
-      nav a[href*="wa.me"] {
+      .hero-actions .btn.light {
         display: none !important;
       }
 
-      /* Hero ke button ek ke neeche ek, pura width */
-      .hero a,
-      section:first-of-type a {
+      .hero-actions .btn {
         display: block !important;
         width: 100% !important;
+        position: static !important;
         text-align: center;
-        margin: 8px 0 !important;
+        margin: 0 0 12px 0 !important;
       }
 
-      /* Green button content ko na dhake */
+      /* ERP button + baki sab button */
+      .btn {
+        white-space: normal !important;
+        text-align: center;
+      }
+
+      /* About / sab section 1 column */
+      section>div,
+      .about>div {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      section {
+        height: auto !important;
+        max-height: none !important;
+        overflow: visible !important;
+      }
+
       body {
         padding-bottom: 76px;
-      }
-
-      a[href*="wa.me"]:not(header a) {
-        font-size: 15px !important;
-        padding: 12px 18px !important;
-        border-radius: 999px !important;
-        box-shadow: 0 4px 16px rgba(0, 0, 0, .25);
-      }
-
-      /* Right side cut fix */
-      .hero,
-      section:first-of-type {
-        margin-left: 0 !important;
-        margin-right: 0 !important;
-        border-radius: 0 !important;
-      }
-    }
-
-    @media (max-width: 768px) {
-
-      /* Hero ke andar wala WhatsApp button hide, green floating wala rahega */
-      section a[href*="wa.me"]:not([class*="float"]):not([class*="fixed"]):not([class*="sticky"]) {
-        display: none !important;
-      }
-
-      /* Text aur button me gap */
-      .hero p,
-      section:first-of-type p {
-        margin-bottom: 20px !important;
-        line-height: 1.5 !important;
-      }
-
-      .hero,
-      section:first-of-type {
-        padding-bottom: 90px !important;
       }
     }
   </style>
